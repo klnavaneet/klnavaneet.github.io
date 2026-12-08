@@ -8,10 +8,6 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I am a PhD student in the [Department of Computer Science](https://www.cs.ucdavis.edu/) at the University of
-California, Davis. I work with my advisor [Dr. Hamed Pirsiavash](https://web.cs.ucdavis.edu/~hpirsiav/)
-on interesting computer vision problems with a focus on self-supervised representation learning from images. I obtained my M.Tech (Research) degree
-in Computational Data Science at the Indian Institute of Science
-(IISc) where I was advised by [Prof. Venkatesh
-Babu](http://cds.iisc.ac.in/faculty/venky/).
-I obtained my B.Tech degree in Electrical and Electronics Engineering from the National Institute of Technology, Karnataka (NITK).
+Hi! I am an Applied Scientist at Amazon in Seattle, where I work on large multimodal models (VLMs) for product understanding and catalog quality at scale. My research focuses on making these models efficient and reliable in practice: compressing large models into small ones through distillation and structured pruning, controlling the precision/recall behavior of black-box VLMs, and evaluating them at scale.
+
+I received my PhD in Computer Science from the University of California, Davis in 2024, advised by [Dr. Hamed Pirsiavash](https://web.cs.ucdavis.edu/~hpirsiav/). My research there focused on self-supervised representation learning from images. Before that, I obtained my M.Tech (Research) in Computational Data Science at the Indian Institute of Science (IISc), advised by [Prof. Venkatesh Babu](http://cds.iisc.ac.in/faculty/venky/), and my B.Tech in Electrical and Electronics Engineering from the National Institute of Technology, Karnataka (NITK).

@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "K L Navaneet"
 title_separator          : "-"
 name                     : &name "K L Navaneet"
-description              : &description "Pursuing PhD in Computer Vision"
+description              : &description "Applied Scientist at Amazon"
 url                      : https://klnavaneet.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "klnavaneet/klnavaneet.github.io"
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "K L Navaneet"
   avatar           : "bio-photo.jpg"
-  bio              : "Pursuing PhD in Computer Vision"
-  location         : "Davis, CA, USA"
-  employer         :
+  bio              : "Applied Scientist at Amazon"
+  location         : "Seattle, WA, USA"
+  employer         : "Amazon"
   pubmed           :
   googlescholar    : "https://scholar.google.co.in/citations?user=StwqUaoAAAAJ&hl=en"
-  email            : "nkadur@ucdavis.edu"
+  email            : "klnavaneet@gmail.com"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
